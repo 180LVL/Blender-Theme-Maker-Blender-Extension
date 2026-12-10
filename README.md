@@ -12,7 +12,7 @@
 [![No dependencies](https://img.shields.io/badge/dependencies-none-success)](#-for-developers)
 [![Languages](https://img.shields.io/badge/UI-English%20%7C%20T%C3%BCrk%C3%A7e-informational)](#-interface-language)
 
-**[English](#-english)** · **[Türkçe](#-türkçe)** · **[⬇ Download / İndir](https://github.com/180LVL/Blender-Theme-Maker/releases/latest)** · **[📖 User Guide](docs/USER_GUIDE.md)**
+**[English](#english)** · **[Türkçe](#türkçe)** · **[⬇ Download / İndir](https://github.com/180LVL/Blender-Theme-Maker/releases/latest)** · **[📖 User Guide](docs/USER_GUIDE.md)**
 
 <img src="docs/images/screenshots/manager_library.png" alt="Theme Maker window (F7) - Library" width="780">
 
@@ -47,7 +47,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 Blender Theme Maker is a full theme studio for Blender. It edits Blender's **real** theme, so every color you
 change shows up in the interface immediately - no mock-ups, no guessing. Build a palette, generate a theme from
@@ -134,7 +134,7 @@ made, endorsed or supported by the Blender Foundation. "Blender" is a trademark 
 
 ---
 
-## 🇹🇷 Türkçe
+## Türkçe
 
 Blender Theme Maker, Blender için eksiksiz bir tema stüdyosudur. Blender'ın **gerçek** temasını düzenler;
 değiştirdiğin her renk arayüzde anında görünür. Palet oluştur, bir görselden tema üret, okunabilirlik için
