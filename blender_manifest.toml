@@ -1,0 +1,36 @@
+schema_version = "1.0.0"
+
+id = "blender_theme_maker"
+version = "2.2.0"
+name = "Blender Theme Maker"
+tagline = "Theme studio: palettes, image to theme, contrast, packages"
+maintainer = "180LVL"
+type = "add-on"
+
+tags = ["User Interface"]
+
+blender_version_min = "4.5.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 180LVL",
+]
+
+[permissions]
+files = "Import/export theme JSON files, presets and backups"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/tools/",
+  "/tests/",
+  "/dist/",
+  "/docs/",
+  ".gitignore",
+  ".gitattributes",
+  "*.zip",
+  "*.tmp",
+]
