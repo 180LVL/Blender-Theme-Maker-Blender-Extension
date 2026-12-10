@@ -168,7 +168,7 @@ on each page sit in collapsible sections (click the arrow) so the window fits on
 - Row icons: **star** = favorite, **eyedropper** = open in Advanced page, **circular arrow** = reset to the
   value at session start. A dot before the name means the value differs from the session start.
 - **Search**: type words in the search field, e.g. `grid`, `vertex select`, `header text`.
-- **Changed only** (dot button next to the filter) shows only what you changed.
+- **Changed Only** (dot button next to the filter) shows only what you changed.
 
 ### HEX codes
 
@@ -222,7 +222,7 @@ future Blender version adds linear-color theme properties, the add-on converts s
   "created": "2026-12-05T10:00:00",
   "modified": "2026-12-05T10:30:00",
   "blender_version": "5.1.2",
-  "addon_version": "1.0.0",
+  "addon_version": "2.2.0",
   "color_encoding": "sRGB hex (display referred), #RRGGBB or #RRGGBBAA",
   "colors":   { "view_3d.space.gradients.high_gradient": "#1A3346", "view_3d.grid": "#2A4458CC" },
   "settings": { "view_3d.vertex_size": 3, "user_interface.wcol_regular.roundness": 0.2 }
@@ -242,12 +242,12 @@ RGBA 0-255 and 0-1, copy/paste through the clipboard, reset to the palette's sav
 favorite color. Favorite colors appear below the editor; click one to use it on the active token.
 
 - **Live**: when on, every token edit is written to the mapped theme colors immediately.
-- **Apply Mapped Colors** writes the tokens to the mapped properties only. **Generate Full Theme** builds a
-  complete theme from the tokens. **Preview Palette Theme** shows it in Preview Studio first.
-  **From Current Theme** reads tokens back from the active theme.
+- **Apply to Theme** writes the tokens to the mapped properties only. **Generate Full Theme** builds a
+  complete theme from the tokens. **Preview** shows it in Preview Studio first.
+  **Read From Theme** reads tokens back from the active theme.
 - **Color Harmony**: choose a rule and **Apply**. Primary is the base color; Secondary, Accent and Selection
   are filled from the rule. The resulting codes are shown before you apply.
-- **Mapping**: the box under the editor lists every real theme property the token writes to
+- **Where It Is Used** (mapping): this section lists every real theme property the selected token writes to
   (e.g. *3D Viewport › Active Object*). **Add Theme Color...** opens a searchable list of all color properties
   this Blender version has; **x** removes one; **Default** resets the mapping. The alpha of each property is kept.
 - **Saved Palettes**: new / save / rename / duplicate / delete / favorite, export to and import from `.json`.
@@ -446,7 +446,7 @@ For classic single-file installs the folder is `<Blender config>/blender_theme_m
 | F7 does nothing | The mouse must be over a 3D Viewport. Check that the shortcut is enabled in the add-on preferences. A conflict warning there means another tool also uses F7. Use **Restore F7 Shortcut** if it was removed. |
 | Theme is gone after restarting Blender | You didn't **Save Preferences**. Re-apply your theme (it is in your collection) and click **Save Preferences**. |
 | "N value(s) not supported ... were skipped" | The theme was made in another Blender version. Everything that exists in your version was applied. Details are in the System Console. |
-| "This JSON file is not a Blender Theme Maker theme" | The file is not in this add-on's format (for example Blender's own XML theme presets). |
+| "This JSON file is not a Blender Theme Maker theme" | The `.json` file is not a theme in this add-on's format (for example a palette file: import it on the Palette page). Blender's own `.xml` themes can be imported directly. |
 | "Permission denied" when saving/exporting | Choose a folder you are allowed to write to. |
 | Interface looks wrong after experimenting | Restore page > **Restore Original Theme**, or **Restore Backup** > *Original theme (first run)*. |
 | Something else | Enable **Developer Mode** in the add-on preferences to print detailed logs to the System Console. |

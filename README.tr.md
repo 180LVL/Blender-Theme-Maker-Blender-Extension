@@ -112,7 +112,7 @@ yazılabilir. Pull request'ler de memnuniyetle karşılanır - lütfen önce tes
 
 ### 📜 Lisans
 
-Blender gibi [GPL-3.0-or-later](LICENSE). Blender Theme Maker bağımsız bir eklentidir; Blender Foundation
+Telif hakkı © 2026 180LVL. Blender gibi [GPL-3.0-or-later](LICENSE) lisansıyla dağıtılır. Blender Theme Maker bağımsız bir eklentidir; Blender Foundation
 tarafından yapılmamış, onaylanmamış ya da desteklenmemektedir. "Blender", Blender Foundation'ın ticari markasıdır.
 
 ---

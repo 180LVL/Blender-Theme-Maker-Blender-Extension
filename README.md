@@ -118,7 +118,7 @@ Pull requests are welcome too - please run the test suite first.
 
 ### 📜 License
 
-[GPL-3.0-or-later](LICENSE), like Blender itself. Blender Theme Maker is an independent add-on and is **not**
+Copyright © 2026 180LVL. Licensed under [GPL-3.0-or-later](LICENSE), like Blender itself. Blender Theme Maker is an independent add-on and is **not**
 made, endorsed or supported by the Blender Foundation. "Blender" is a trademark of the Blender Foundation.
 
 ---

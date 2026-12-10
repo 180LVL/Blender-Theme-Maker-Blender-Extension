@@ -21,7 +21,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and the proje
 - Light palettes from Base Colors / Image → Theme used light text on light backgrounds in a few places.
 - History timeline could list a 'Theme Saved' marker after a change made in the same clock tick (seen on
   Windows); entries are now ordered by creation.
-
 - F7 window: the page list now uses a property instead of operator buttons, so an open window reliably
   redraws the chosen page.
 - F7 window: the Colors page of large sections (e.g. User Interface, 24 groups) was taller than a 1080p
