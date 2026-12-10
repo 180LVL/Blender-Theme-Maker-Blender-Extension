@@ -14,11 +14,36 @@
 
 **[English](#-english)** · **[Türkçe](#-türkçe)** · **[⬇ Download / İndir](https://github.com/180LVL/Blender-Theme-Maker/releases/latest)** · **[📖 User Guide](docs/USER_GUIDE.md)**
 
-<img src="docs/images/gallery.png" alt="Built-in and generated themes" width="100%">
+<img src="docs/images/screenshots/manager_library.png" alt="Theme Maker window (F7) - Library" width="780">
 
-<sub>8 built-in dark themes and 4 generated light themes, rendered by the add-on's own Preview Studio.</sub>
+<sub>The Theme Maker window: press <b>F7</b> in the 3D Viewport · Tema Yapıcı penceresi: 3B görünümde <b>F7</b></sub>
 
 </div>
+
+---
+
+### 📸 Screenshots / Ekran görüntüleri
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/screenshots/design_palette.png" alt="Palette"><br><b>Palette</b> · 10-color palette, harmony rules, live mapping<br><sub>Palet · 10 renkli palet, uyum kuralları, canlı eşleme</sub></td>
+<td width="50%"><img src="docs/images/screenshots/smart_image.png" alt="Image to Theme"><br><b>Image → Theme</b> · build a theme from any picture<br><sub>Görselden tema · herhangi bir resimden tema oluştur</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/screenshots/smart_generator.png" alt="Generator"><br><b>Generator</b> · 16 styles, dark / light tone, seed<br><sub>Üretici · 16 stil, koyu / açık ton, tohum</sub></td>
+<td><img src="docs/images/screenshots/smart_access.png" alt="Contrast checker"><br><b>Contrast</b> · WCAG checks with one-click Fix<br><sub>Kontrast · tek tıkla düzelten WCAG denetimi</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/screenshots/design_editor.png" alt="Colors"><br><b>Colors</b> · every theme color and value, searchable<br><sub>Renkler · aranabilir tüm tema renkleri ve değerleri</sub></td>
+<td><img src="docs/images/screenshots/design_preview.png" alt="Preview Studio"><br><b>Preview Studio</b> · sample components in any theme<br><sub>Önizleme Stüdyosu · istenen temada örnek arayüz öğeleri</sub></td>
+</tr>
+</table>
+
+### 🌈 Built-in & generated themes / Hazır ve üretilen temalar
+
+<img src="docs/images/gallery.png" alt="Built-in and generated themes" width="100%">
+
+<sub>8 built-in dark themes and 4 generated light themes · 8 hazır koyu tema ve 4 üretilmiş açık tema</sub>
 
 ---
 
